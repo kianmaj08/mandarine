@@ -1,0 +1,48 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "data"
+    label: "Karten"
+    files:
+      - file: "data/cards.json"
+        label: "Alle Karten"
+        name: "cards"
+        format: "json"
+        fields:
+          - label: "Karten"
+            name: "cards"
+            widget: "list"
+            fields:
+              - {label: "Titel", name: "title", widget: "string"}
+              - {label: "Beschreibung", name: "description", widget: "text"}
+              - {label: "Autor:innen", name: "authors", widget: "string", required: false}
+              - label: "Tags (Fächer)"
+                name: "tags"
+                widget: "select"
+                multiple: true
+                options: ["Deutsch","Mathe","Englisch","Chemie","Informatik","Philosophie","Kunst","Geschichte","Physik","Erdkunde","Cybersecurity","Sport","Spanisch"]
+              - label: "Status-Badge"
+                name: "status"
+                widget: "select"
+                required: false
+                options:
+                  - { label: "Fertig", value: "done" }
+                  - { label: "In Arbeit", value: "wip" }
+                  - { label: "Test", value: "test" }
+                  - { label: "Coming Soon", value: "soon" }
+              - {label: "Button-Text", name: "cta", widget: "string", required: false, default: "Öffnen"}
+              - {label: "URL (Ziel)", name: "url", widget: "string", required: false}
+              - label: "Kartentyp"
+                name: "type"
+                widget: "select"
+                options:
+                  - { label: "Website", value: "website" }
+                  - { label: "Präsentation", value: "praesentation" }
+                  - { label: "Video", value: "video" }
+                  - { label: "Spiel", value: "spiel" }
+                default: "website"

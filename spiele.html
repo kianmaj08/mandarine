@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spiele • oberstufe.site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/app.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="/assets/parallax.js"></script>
+</head>
+<body data-page="spiele">
+  <header class="site-header glass">
+    <div class="brand"><a href="/"><strong>oberstufe.site</strong></a></div>
+    <nav class="main-nav">
+      <a href="/" class="nav-link">Home</a>
+      <a href="/powerpoints.html" class="nav-link ">PowerPoints</a>
+      <a href="/videos.html" class="nav-link ">Videos</a>
+      <a href="/spiele.html" class="nav-link active">Spiele</a>
+    </nav>
+    <div class="actions">
+      <button id="settingsBtn" class="icon-btn" aria-label="Einstellungen">⚙</button>
+      <div id="settingsPanel" class="settings-panel">
+        <div class="settings-row">
+          <span>Theme</span>
+          <label class="toggleSwitch">
+            <input id="checkboxInput" type="checkbox">
+            <span class="toggleSwitch"></span>
+          </label>
+        </div>
+        <div class="settings-row">
+          <a target="_blank" rel="noopener" href="/admin/">Admin-Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="content content-top">
+    <h1>Spiele</h1>
+    <div class="searchbar">
+      <input id="searchInput" type="search" placeholder="Suchen nach Titel, Beschreibung, Autor:innen oder Tags …" />
+    </div>
+    <section id="cardsGrid" class="cards-grid"></section>
+  </main>
+
+  <a class="floating feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSc7hitAkvgDHXnOKgRpvolibMhm3iHeag_V-Azm4Mz8zef63w/viewform" target="_blank" rel="noopener">Feedback</a>
+  <button id="toTopBtn" class="floating to-top" aria-label="Nach oben">↑</button>
+
+  <footer class="site-footer glass">
+    <a class="footer-link" href="/projekt-einreichen.html">Projekt einreichen</a>
+    <span>© 2025 oberstufe.site</span>
+    <a class="qr" href="https://oberstufe.site" target="_blank" rel="noopener" aria-label="QR zu oberstufe.site">
+      <img src="/assets/Oberstufesite.jpg" alt="QR-Code zu oberstufe.site" width="80" height="80" />
+    </a>
+  </footer>
+</body>
+</html>

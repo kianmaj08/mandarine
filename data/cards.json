@@ -1,0 +1,52 @@
+{
+  "cards": [
+    {
+      "title": "Abitur-Klausur: Erörterung üben",
+      "description": "Arbeitsblatt mit Leitfragen und Beispielgliederung.",
+      "authors": "Team Deutsch",
+      "tags": [
+        "Deutsch"
+      ],
+      "status": "done",
+      "cta": "Öffnen",
+      "url": "https://example.com/deutsch-erorterung",
+      "type": "website"
+    },
+    {
+      "title": "Chemisches Gleichgewicht – Crashkurs",
+      "description": "Kompakte Präsentation mit MWG, K und Einflussfaktoren.",
+      "authors": "Chemie-AG",
+      "tags": [
+        "Chemie"
+      ],
+      "status": "wip",
+      "cta": "Öffnen",
+      "url": "https://example.com/chemie-gleichgewicht",
+      "type": "praesentation"
+    },
+    {
+      "title": "Python Grundlagen in 20 Minuten",
+      "description": "Kurzvideo: Datentypen, Schleifen, Funktionen.",
+      "authors": "Informatik-Tutorium",
+      "tags": [
+        "Informatik"
+      ],
+      "status": "test",
+      "cta": "Learn More",
+      "url": "https://example.com/python-video",
+      "type": "video"
+    },
+    {
+      "title": "Europa-Quiz",
+      "description": "Spielerisch Hauptstädte und Flüsse lernen.",
+      "authors": "Geo-Team",
+      "tags": [
+        "Erdkunde"
+      ],
+      "status": "soon",
+      "cta": "Spielen",
+      "url": "https://example.com/europa-quiz",
+      "type": "spiel"
+    }
+  ]
+}
